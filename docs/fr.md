@@ -166,3 +166,5 @@ attendant. La configuration illisible dans Gladys : redemandée après
   Un calendrier vide est renvoyé en entier, une fois.
 - Aucun appareil, aucun déclencheur de scène : le prix sert à travers le
   contrat.
+
+AESO et son logo sont des marques de Alberta Electric System Operator. Cette intégration est non officielle, sans lien avec Alberta Electric System Operator ni approuvée par Alberta Electric System Operator.

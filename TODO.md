@@ -36,6 +36,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: forbidden; https://www.aeso.ca/legal says the AESO logo may not be used without written permission; trademark notice kept
 - Version 0.1.0 set by hand (package.json, lock, manifest, docker_image).
 - `gladys_version: ">=5.3.0"`: `countries: ["CA"]` (Louis, 2026-11-12) needs
   5.3.0; `energy_contracts` needs 5.2.0.

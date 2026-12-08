@@ -30,3 +30,5 @@ read is left unknown. The forecast pool price is never read.
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), the Gladys SDK.
+
+AESO and its logo are trademarks of Alberta Electric System Operator. This integration is unofficial and is not affiliated with, endorsed or sponsored by Alberta Electric System Operator.

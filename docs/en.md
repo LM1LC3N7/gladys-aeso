@@ -157,3 +157,5 @@ time up to 5 minutes.
   oldest stored state) are never sent again. An empty calendar is sent again
   whole, once.
 - No device, no scene trigger: the price is used through the contract.
+
+AESO and its logo are trademarks of Alberta Electric System Operator. This integration is unofficial and is not affiliated with, endorsed or sponsored by Alberta Electric System Operator.
